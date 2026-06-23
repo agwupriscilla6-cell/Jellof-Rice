@@ -1,0 +1,31 @@
+@import "tailwindcss";
+ul li{
+    @apply flex items-center gap-2 py-1
+}
+.key{
+    @apply border border-orange-600 text-black/60 w-6 h-6  flex items-center rounded-full bg-green-300
+}
+img{
+    @apply md:w-35 w-25 h-25 md:h-35 rounded-full
+}
+.pet h1{
+    @apply font-bold absolute bottom-18 md:bottom-20 text-sm md:text-lg text-white  left-2 md:left-3 
+}
+.pet{
+    @apply relative
+}
+.pet button{
+    @apply ml-1 md:ml-8 mt-3 px-5 py-1 bg-green-500 rounded-2xl text-black/60
+}
+summary{
+    @apply md:text-xl text-lg
+}
+details{
+    @apply bg-white md:px-5 px-3 md:py-5 py-3 rounded-2xl
+}
+details p{
+    @apply text-orange-600
+}
+nav a{
+    @apply hover:bg-orange-500 px-3 py-1 rounded-2xl text-green-600 hover:text-white
+}
